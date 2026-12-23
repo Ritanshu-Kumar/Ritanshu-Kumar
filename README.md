@@ -55,7 +55,7 @@ From training models to building usable applications, I like turning ideas into 
 </p>
 
 <p align="center">
-  <img src="./assets/stats.png?v=51060572698" width="100%" alt="GitHub analytics">
+  <img src="./assets/stats.png?v=51330939986" width="100%" alt="GitHub analytics">
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ From training models to building usable applications, I like turning ideas into 
 </p>
 
 <p align="center">
-  <img src="./assets/year.png?v=51060572698" width="100%" alt="GitHub contribution graph">
+  <img src="./assets/year.png?v=51330939986" width="100%" alt="GitHub contribution graph">
 </p>
 
 <p align="center">
